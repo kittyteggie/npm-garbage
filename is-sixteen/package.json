@@ -1,0 +1,20 @@
+{
+  "name": "is-sixteen",
+  "version": "1.0.1",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kittyteggie/npm-garbage.git"
+  },
+  "keywords": ["number","sixteen","check","value"],
+  "author": "kittyteggie",
+  "license": "Unlicense",
+  "description": "Checks if a value is exactly sixteen",
+  "bugs": {
+    "url": "https://github.com/kittyteggie/npm-garbage/issues"
+  },
+  "homepage": "https://github.com/kittyteggie/npm-garbage/tree/main/is-sixteen#readme"
+}
